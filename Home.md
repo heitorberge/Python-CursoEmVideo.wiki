@@ -31,4 +31,4 @@ Este repositório pode ser um excelente recurso para:
 
 * Revisão: Consultar exemplos e resoluções de exercícios do Curso em Vídeo.
 * Estudo: Entender a aplicação prática dos conceitos de Python.
-* Colaboração: Contribuir com melhorias ou novas resoluções, caso seja um repositório aberto para isso.
+* Colaboração: Contribuir com melhorias ou novas resoluções.
